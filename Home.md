@@ -54,12 +54,6 @@ Many sections of the script include lists of commands and a description. To add 
 
 Make sure to modify the list corresponding to the appropriate operating type. For example, to modify the network information collected for a Linux system find and change the network "cmds" list using the above syntax:
 
-############################################## 
-#
-#	Network Information		     
-#
-##############################################
-	""")
 
 		# Linux, Windows,and OSX Network Related Commands
 		#
